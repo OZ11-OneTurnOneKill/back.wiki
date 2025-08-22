@@ -1,6 +1,6 @@
 <img width="500" alt="ascii-art-text (2)" src="https://github.com/user-attachments/assets/68194d15-3910-4b13-8d28-582ded445f72" />
 
-### PROJECT
+## PROJECT
 ### [[✨원트원클|Home]]
 <details>
 <summary>[[🔙 BACK|]]</summary>
