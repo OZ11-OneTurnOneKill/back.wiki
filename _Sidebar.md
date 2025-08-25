@@ -19,7 +19,7 @@
 <summary>👩🏻‍💻 USER :: 김희수</summary>
 <div markdown="1">
 <ul>
-<li>기능 개발</li>
+<li><a href="https://github.com/OZ11-OneTurnOneKill/back/wiki/::%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8::">소셜로그인</a></li>
 <li>기능 개발</li>
 </ul>
 </div>
